@@ -1,0 +1,15 @@
+msfadmin
+admin
+administrator
+user
+root
+guest
+service
+postgres
+sys
+klog
+ftp
+www-data
+mysql
+tomcat
+dvwa
